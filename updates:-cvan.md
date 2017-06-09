@@ -7,6 +7,8 @@
     - [<img width="400" src="https://user-images.githubusercontent.com/203725/26957291-debc7f96-4c78-11e7-918a-5c19b5fabf05.png" alt="Screencast of qbrt: add keyboard shortcuts (PR mozilla/qbrt#56)">](https://vimeo.com/220904063)
 - **commented** to [ask a question and ask for the URL of the problematic demo](https://github.com/aframevr/aframe/issues/1906#issuecomment-307300353) on [PR `aframevr/aframe#1906`](https://github.com/aframevr/aframe/issues/1906): `webkit-playsinline not working in iOS10`
 - **commented** to [provide an answer and ask follow-up questions](https://github.com/googlevr/webvr-polyfill/issues/258#issue-234318846) for [PR `googlevr/webvr-polyfill#258`](https://github.com/googlevr/webvr-polyfill/issues/258): `vrdisplayconnect event fires on unused shim VRDisplay`
+- **commented** to [suggest possible solutions](googlevr/webvr-polyfill/issues/255) of supporting lazy-loading the WebVR Polyfill in [PR `googlevr/webvr-polyfill/issues/255`](https://github.com/googlevr/webvr-polyfill/issues/255#issuecomment-307305252): `Asynchronous lazy loading`
+
 
 # Wed, June 7, 2017
 
