@@ -8,7 +8,7 @@
 # Wed, June 7, 2017
 
 - **created** a [spreadsheet of browser-support data in A-Frame for the WebVR API on Android and iOS devices](https://docs.google.com/spreadsheets/d/1oZdSMQ4SmmUJdfYccE2MP2fgKMe95fYhVKYS78326zk/pubhtml), with and without the [WebVR Polyfill](https://github.com/googlevr/webvr-polyfill) ([editable version here](https://docs.google.com/spreadsheets/d/1oZdSMQ4SmmUJdfYccE2MP2fgKMe95fYhVKYS78326zk/edit)) (per [this comment in PR `aframevr/aframe#2700`](https://github.com/aframevr/aframe/pull/2700#issuecomment-306912030))
-- **commented** on [PR `aframevr/aframe#1671`](https://github.com/aframevr/aframe/pull/1671#issuecomment-306971688) [to recommend closing the PR](https://github.com/aframevr/aframe/pull/1671#issuecomment-306971688)
-- **updated** [PR `mozilla/qbrt#56`](https://github.com/mozilla/qbrt/pull/56): add keyboard shortcuts for toggling the Dev Tools and reloading the browser window
+- **commented** to [recommend closing](https://github.com/aframevr/aframe/pull/1671#issuecomment-306971688) [PR `aframevr/aframe#1671`](https://github.com/aframevr/aframe/pull/1671): `Replace budo with browserSync`
+- **updated** [PR `mozilla/qbrt#56`](https://github.com/mozilla/qbrt/pull/56): `add keyboard shortcuts for toggling the Dev Tools and reloading the browser window`
     - [<img width="400" src="https://i.vimeocdn.com/video/639021896.webp?mw=1920&amp;mh=1080&amp;q=70" alt="Screencast of qbrt: add keyboard shortcuts (PR mozilla/qbrt#56)">](https://vimeo.com/220894157)
 - **reviewed** [PR `googlevr/webvr-polyfill#259`](https://github.com/googlevr/webvr-polyfill/pull/259): `Expose InstallWebVRSpecShim`
