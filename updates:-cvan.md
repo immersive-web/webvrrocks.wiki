@@ -4,6 +4,7 @@
     - [<img width="400" src="https://i.vimeocdn.com/video/639034261.webp?mw=1920&amp;mh=1080&amp;q=70" alt="Screencast of qbrt: add keyboard shortcuts (PR mozilla/qbrt#56)">](https://vimeo.com/220904063)
 - **filed** [issue `mozilla/qbrt#100`](https://github.com/mozilla/qbrt/issues/100): `allow DevTools to be pinned to the browser window (bottom or right)`
     - [<img width="400" src="https://user-images.githubusercontent.com/203725/26957291-debc7f96-4c78-11e7-918a-5c19b5fabf05.png" alt="Screencast of qbrt: add keyboard shortcuts (PR mozilla/qbrt#56)">](https://vimeo.com/220904063)
+- **commented** to [ask question and ask for URL of demo](https://github.com/aframevr/aframe/issues/1906#issuecomment-307300353) on [PR `aframevr/aframe#1906`](https://github.com/aframevr/aframe/issues/1906): `webkit-playsinline not working in iOS10`
 
 # Wed, June 7, 2017
 
