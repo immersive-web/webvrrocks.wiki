@@ -8,7 +8,9 @@
 - **commented** to [ask a question and ask for the URL of the problematic demo](https://github.com/aframevr/aframe/issues/1906#issuecomment-307300353) on [issue `aframevr/aframe#1906`](https://github.com/aframevr/aframe/issues/1906): `webkit-playsinline not working in iOS10`
 - **commented** to [provide an answer and ask follow-up questions](https://github.com/googlevr/webvr-polyfill/issues/258#issue-234318846) for [issue `googlevr/webvr-polyfill#258`](https://github.com/googlevr/webvr-polyfill/issues/258): `vrdisplayconnect event fires on unused shim VRDisplay`
 - **commented** to [suggest possible solutions](googlevr/webvr-polyfill/issues/255) of supporting lazy-loading the WebVR Polyfill in [issue `googlevr/webvr-polyfill/issues/255`](https://github.com/googlevr/webvr-polyfill/issues/255#issuecomment-307305252): `Asynchronous lazy loading`
-- **commented** to [ask methods of toggling debug mode](https://github.com/googlevr/webvr-polyfill/issues/250#issuecomment-307305998) in [issue `googlevr/webvr-polyfill#250`](https://github.com/googlevr/webvr-polyfill/issues/250)
+- **commented** to [ask methods of toggling debug mode](https://github.com/googlevr/webvr-polyfill/issues/250#issuecomment-307305998) in [issue `googlevr/webvr-polyfill#250`](https://github.com/googlevr/webvr-polyfill/issues/250): `Expose debugging values`
+- **commented** to [mention Wake Lock API and agree with temporary workaround](https://github.com/googlevr/webvr-polyfill/issues/169#issuecomment-307307025) in [issue `googlevr/webvr-polyfill#169`](https://github.com/googlevr/webvr-polyfill/issues/169): `Calling VRDisplay.requestPresent causes autoplaying video elements to stop playing on iOS devices`
+
 
 # Wed, June 7, 2017
 
