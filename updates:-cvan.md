@@ -10,6 +10,7 @@
 - **commented** to [suggest possible solutions](googlevr/webvr-polyfill/issues/255) of supporting lazy-loading the WebVR Polyfill in [issue `googlevr/webvr-polyfill/issues/255`](https://github.com/googlevr/webvr-polyfill/issues/255#issuecomment-307305252): `Asynchronous lazy loading`
 - **commented** to [ask methods of toggling debug mode](https://github.com/googlevr/webvr-polyfill/issues/250#issuecomment-307305998) in [issue `googlevr/webvr-polyfill#250`](https://github.com/googlevr/webvr-polyfill/issues/250): `Expose debugging values`
 - **commented** to [mention Wake Lock API and agree with temporary workaround](https://github.com/googlevr/webvr-polyfill/issues/169#issuecomment-307307025) in [issue `googlevr/webvr-polyfill#169`](https://github.com/googlevr/webvr-polyfill/issues/169): `Calling VRDisplay.requestPresent causes autoplaying video elements to stop playing on iOS devices`
+- **commented** to [clarify issue and provide possible solutions](https://github.com/googlevr/webvr-polyfill/issues/83#issuecomment-307309528) in [issue `googlevr/webvr-polyfill/issues/83`](https://github.com/googlevr/webvr-polyfill/issues/83)
 
 
 # Wed, June 7, 2017
