@@ -1,5 +1,6 @@
 # Thu, June 8, 2017
 
+- **filed** issue [`WebVRRocks/webvrrocks#255`](https://github.com/WebVRRocks/webvrrocks/issues/255): `Include photos from "xrpics" repo`
 - **updated** [PR `mozilla/qbrt#56`](https://github.com/mozilla/qbrt/pull/56) with code changes to address toggling DevTools multiple times; made code dry
     - [<img width="400" src="https://i.vimeocdn.com/video/639034261.webp?mw=1920&amp;mh=1080&amp;q=70" alt="Screencast of qbrt: add keyboard shortcuts (PR mozilla/qbrt#56)">](https://vimeo.com/220904063)
 - **filed** [issue `mozilla/qbrt#100`](https://github.com/mozilla/qbrt/issues/100): `allow DevTools to be pinned to the browser window (bottom or right)`
