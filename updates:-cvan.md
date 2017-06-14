@@ -7,6 +7,7 @@
 - **opened** [PR `aframevr-userland/aframe-cli#34`](https://github.com/aframevr-userland/aframe-cli/pull/34): `Improve handling of sub-packages`
     - [<img width="400" src="https://i.vimeocdn.com/video/639858486_1280x650.webp" alt="Screencast of aframe-cli: Improve handling of sub-packages (PR aframevr-userland/aframe-cli#34)">](https://vimeo.com/221560261)
 - **commented** on [issue `aframevr/aframe#2769`](https://github.com/aframevr/aframe/issues/2769#issuecomment-308386487): `Daydream controller doesn't work and entering VR mode throws a critical error`
+- **filed** [issue `aframevr-userland/aframe-cli#35`](https://github.com/aframevr-userland/aframe-cli/issues/35): `have "npm run release" update version in root "package.json"`
 
 
 # Mon, June 12, 2017
