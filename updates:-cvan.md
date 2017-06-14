@@ -4,10 +4,11 @@
 - **closed** [issue `aframevr/aframe-site#420`](https://github.com/aframevr/aframe-site/issues/420) and [commented that the issue has been resolved](https://github.com/aframevr/aframe-site/issues/420#issuecomment-308321950): `Add Mozilla logo to sidebar on Docs/secondary page`
 - **filed** [issue `aframevr/aframe#2771`](https://github.com/aframevr/aframe/issues/2771): `"npm install aframe@5.0.0" fails: fetchPackageMetaData error: pathspec 'a02a8089b' did not match any file(s) known to git.`
 - **filed** [issue `aframevr/aframe#2773`](https://github.com/aframevr/aframe/issues/2773): `Point to moved dependency in package.json: "@tween/tween.js" (instead of "tween.js")`
-- **opened** [PR `aframevr-userland/aframe-cli#34`](https://github.com/aframevr-userland/aframe-cli/pull/34): `Improve handling of sub-packages`
+- **opened** and **merged** [PR `aframevr-userland/aframe-cli#34`](https://github.com/aframevr-userland/aframe-cli/pull/34): `Improve handling of sub-packages`
     - [<img width="400" src="https://i.vimeocdn.com/video/639858486_1280x650.webp" alt="Screencast of aframe-cli: Improve handling of sub-packages (PR aframevr-userland/aframe-cli#34)">](https://vimeo.com/221560261)
 - **commented** on [issue `aframevr/aframe#2769`](https://github.com/aframevr/aframe/issues/2769#issuecomment-308386487): `Daydream controller doesn't work and entering VR mode throws a critical error`
 - **filed** [issue `aframevr-userland/aframe-cli#35`](https://github.com/aframevr-userland/aframe-cli/issues/35): `have "npm run release" update version in root "package.json"`
+- **opened** and **merged** [PR `aframevr-userland/aframe-cli#36`](https://github.com/aframevr-userland/aframe-cli/pull/36): `bump packages`
 
 
 # Mon, June 12, 2017
