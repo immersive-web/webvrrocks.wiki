@@ -1,3 +1,19 @@
+# Tue, June 13, 2017
+
+- **reviewed** [PR `aframevr/aframe#2751`](https://github.com/aframevr/aframe/pull/2751) again, per latest changes: `handle vrdisplaypresentchange when triggering enter/exit VR outside aframe (fixes #2614)`
+- **closed** [issue `aframevr/aframe-site#420`](https://github.com/aframevr/aframe-site/issues/420) and [commented that the issue has been resolved](https://github.com/aframevr/aframe-site/issues/420#issuecomment-308321950): `Add Mozilla logo to sidebar on Docs/secondary page`
+- **filed** [issue `aframevr/aframe#2771`](https://github.com/aframevr/aframe/issues/2771): `"npm install aframe@5.0.0" fails: fetchPackageMetaData error: pathspec 'a02a8089b' did not match any file(s) known to git.`
+- **filed** [issue `aframevr/aframe#2773`](https://github.com/aframevr/aframe/issues/2773): `Point to moved dependency in package.json: "@tween/tween.js" (instead of "tween.js")`
+- **opened** [PR `aframevr-userland/aframe-cli#34`](https://github.com/aframevr-userland/aframe-cli/pull/34): `Improve handling of sub-packages`
+    - [<img width="400" src="https://i.vimeocdn.com/video/639858486_1280x650.webp" alt="Screencast of aframe-cli: Improve handling of sub-packages (PR aframevr-userland/aframe-cli#34)">](https://vimeo.com/221560261)
+- **commented** on [issue `aframevr/aframe#2769`](https://github.com/aframevr/aframe/issues/2769#issuecomment-308386487): `Daydream controller doesn't work and entering VR mode throws a critical error`
+
+
+# Mon, June 12, 2017
+
+- **reviewed** [PR `aframevr/aframe#2751`](https://github.com/aframevr/aframe/pull/2751): `handle vrdisplaypresentchange when triggering enter/exit VR outside aframe (fixes #2614)`
+
+
 # Thu, June 8, 2017
 
 - **filed** [issue `WebVRRocks/webvrrocks#255`](https://github.com/WebVRRocks/webvrrocks/issues/255): `Include photos from "xrpics" repo`
