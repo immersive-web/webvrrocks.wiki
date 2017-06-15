@@ -3,7 +3,7 @@
 - **scheduled** projects on the [Roadmap calendars](https://beta.onroadmap.com/team/webvr) with some tasks for today
 - chat with Casey about Monkey Bars and his [`follow-spline` component](https://github.com/caseyyee/aframe-follow-spline-component), and headless GIF/video recording (for animated thumbnails/previews on Monkey Bars)
 - **emailed** manager re: interview scheduling
-- **emailed** recruiter re: upcoming interview
+- **emailed** recruiter re: upcoming, rescheduled interview
 - **emailed** interviewing manager + recruiters re: interview questions and topics/domains
 - **scheduled** projects on the [Roadmap calendars](https://beta.onroadmap.com/team/webvr) with some more tasks for the next several days
 
