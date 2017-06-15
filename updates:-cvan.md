@@ -1,3 +1,13 @@
+# Wed, June 14, 2017
+
+- **scheduled** projects on the [Roadmap calendars](https://beta.onroadmap.com/team/webvr) with some tasks for today
+- chat with Casey about Monkey Bars and his [`follow-spline` component](https://github.com/caseyyee/aframe-follow-spline-component), and headless GIF/video recording (for animated thumbnails/previews on Monkey Bars)
+- **emailed** manager re: interview scheduling
+- **emailed** recruiter re: upcoming interview
+- **emailed** interviewing manager + recruiters re: interview questions and topics/domains
+- **scheduled** projects on the [Roadmap calendars](https://beta.onroadmap.com/team/webvr) with some more tasks for the next several days
+
+
 # Tue, June 13, 2017
 
 - **reviewed** [PR `aframevr/aframe#2751`](https://github.com/aframevr/aframe/pull/2751) again, per latest changes: `handle vrdisplaypresentchange when triggering enter/exit VR outside aframe (fixes #2614)`
