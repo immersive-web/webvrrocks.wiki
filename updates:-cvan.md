@@ -3,6 +3,7 @@
 - **presented** in weekly internal Mozilla VR/AR video-conference team meeting the initial prototype of an A-Frame Statistics dashboard (backed by real data)
     - [<img width="400" src="https://ipfs.io/ipfs/QmaLySQY5M373SPydSHqj24Mp7xPSFa2TEk9CafTrWFDUd/" alt="Screencast of A-Frame Statistics dashboard (initial alpha version)">](https://ipfs.io/ipfs/QmaLySQY5M373SPydSHqj24Mp7xPSFa2TEk9CafTrWFDUd/)
 - **commented** with [pointers for addressing issues](https://github.com/googlevr/webvr-polyfill/pull/264/files#r123132384) in [PR `googlevr/webvr-polyfill#264`](https://github.com/googlevr/webvr-polyfill/pull/264): `fix webvr polyfill for chromium/rift (fixes #263)`
+- **reviewed** [PR `googlevr/webvr-polyfill#261`](https://github.com/googlevr/webvr-polyfill/pull/261#pullrequestreview-45311669): `Use clientWidth/clientHeight instead of window.innerWidth/window.innerHeight`
 
 
 # Mon, Jun 19, 2017
