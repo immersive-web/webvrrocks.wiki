@@ -1,3 +1,22 @@
+# Tue, Jun 20, 2017
+
+- **presented** in weekly internal Mozilla VR/AR video-conference team meeting the initial prototype of an A-Frame Statistics dashboard (backed by real data)
+    - [<img width="400" src="https://ipfs.io/ipfs/QmaLySQY5M373SPydSHqj24Mp7xPSFa2TEk9CafTrWFDUd/" alt="Screencast of A-Frame Statistics dashboard (initial alpha version)">](https://ipfs.io/ipfs/QmaLySQY5M373SPydSHqj24Mp7xPSFa2TEk9CafTrWFDUd/)
+- **commented** with [pointers for addressing issues](https://github.com/googlevr/webvr-polyfill/pull/264/files#r123132384) in [PR `googlevr/webvr-polyfill#264`](https://github.com/googlevr/webvr-polyfill/pull/264): `fix webvr polyfill for chromium/rift (fixes #263)`
+
+
+# Mon, Jun 19, 2017
+
+- **built** an [HTTP REST API](https://index-api.aframe.io/) for submission of A-Frame sites/scenes/works to the _**A-Frame Index**_
+    - currently supported: submission via site URL, W3C Web-App Manifest URL, JSON blob
+    - if a site does not have a Manifest, a manifest is synthesised from the document's `<title>`/`<meta>` tags and favicons (i.e., `link[rel~="icon"]` tags)
+   - repeated submissions of manifests are recorded (audit-trail history) and deduplicated as single unique "works" (keyed by manifest URL)
+    - [<img width="400" src="https://i.vimeocdn.com/video/640984200_1280x754.webp" alt="Screencast of A-Frame Index REST API (submission flow via cURL POST)">](https://vimeo.com/222446499)
+- **prototyped** an initial version of an A-Frame Statistics dashboard (backed by real data); built with the intention of kickstarting discussions of public-facing aggregated stats for A-Frame
+    - [<img width="400" src="https://ipfs.io/ipfs/QmaLySQY5M373SPydSHqj24Mp7xPSFa2TEk9CafTrWFDUd/" alt="Screencast of A-Frame Statistics dashboard (initial alpha version)">](https://ipfs.io/ipfs/QmaLySQY5M373SPydSHqj24Mp7xPSFa2TEk9CafTrWFDUd/)
+    - [<img width="400" src="https://i.vimeocdn.com/video/640975182_1280x765.webp" alt="Screencast of A-Frame Statistics dashboard (initial alpha version)">](https://vimeo.com/222441105)
+
+
 # Wed, June 14, 2017
 
 - **scheduled** projects on the [Roadmap calendars](https://beta.onroadmap.com/team/webvr) with some tasks for today
