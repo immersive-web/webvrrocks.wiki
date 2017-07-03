@@ -2,6 +2,7 @@
 
 * **reviewed** [PR `aframevr-userland/aframe-cli` #53](https://github.com/aframevr-userland/aframe-cli/pull/53#discussion-diff-125119103R57): `Updates project manifest with recorded video`
 * **updated** [PR `sindresorhus/awesome-lint` #17](https://github.com/sindresorhus/awesome-lint/pull/17) (per review feedback): `Use closest "package.json" to override default config settings from "config.js"`
+* **reviewed** [PR `aframevr-userland/aframe-cli` #53](https://github.com/aframevr-userland/aframe-cli/pull/53/files) (again): `Updates project manifest with recorded video`
 
 
 # Tue, Jun 20, 2017
