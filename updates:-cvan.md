@@ -1,3 +1,8 @@
+# Sun, Jul 2, 2017
+
+* **reviewed** [PR `aframevr-userland/aframe-cli` #53](https://github.com/aframevr-userland/aframe-cli/pull/53#discussion-diff-125119103R57): `Updates project manifest with recorded video`
+
+
 # Tue, Jun 20, 2017
 
 - **presented** in weekly internal Mozilla VR/AR video-conference team meeting the initial prototype of an A-Frame Statistics dashboard (backed by real data)
