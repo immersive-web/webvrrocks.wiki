@@ -1,3 +1,8 @@
+# Tue, Jul 11, 2017
+
+* **handled** transferring of A-Frame properties on Google Analytics
+
+
 # Sun, Jul 2, 2017
 
 * **reviewed** [PR `aframevr-userland/aframe-cli` #53](https://github.com/aframevr-userland/aframe-cli/pull/53#discussion-diff-125119103R57): `Updates project manifest with recorded video`
