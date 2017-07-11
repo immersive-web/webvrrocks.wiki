@@ -1,6 +1,8 @@
 # Tue, Jul 11, 2017
 
 * **handled** transferring of A-Frame properties on Google Analytics
+* **filed** [issue `aframevr/aframe-site` #439](https://github.com/aframevr/aframe-site/issues/439): `Cannot install Node dependencies with npm5 because of "node-pre-gyp" bug`
+* **opened** [PR `aframevr/aframe-site` #440)(https://github.com/aframevr/aframe-site/pull/440): `do not use `package-lock.json` (workaround for "node-pre-gyp" bug on npm5: mapbox/node-pre-gyp#298) (fixes #439)`
 
 
 # Sun, Jul 2, 2017
